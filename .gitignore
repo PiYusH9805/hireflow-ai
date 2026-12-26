@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+credentials.json
+client_secret*.json
+token.json
+*_token.json
+
+# Private user data and local state
+data/
+*.db
+*.sqlite
+*.sqlite3
+uploads/
+logs/
+*.log
+
+# Local backups and editor files
+.backups/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
