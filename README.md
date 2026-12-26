@@ -1,5 +1,9 @@
 # HireFlow AI
 
+[MIT license](LICENSE) · [Contribute](CONTRIBUTING.md) · [Security](SECURITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Changelog](CHANGELOG.md)
+
+Maintained by [Piyush Sharma](https://github.com/PiYusH9805). For a first contribution, [run the offline tests](CONTRIBUTING.md#run-the-offline-tests) without setting up cloud accounts or uploading resumes.
+
 **Version 0.7.0 — AI-assisted recruitment workspace with recruiter-scoped data, evidence-based resume screening, interview preparation, scheduling, and a read-only MCP assistant.**
 
 HireFlow AI is a local Streamlit application for recruiters. AI prepares structured drafts and evidence; the recruiter reviews the information and makes hiring decisions. It is not an autonomous hiring decision system and is not yet certified for public production deployment.
@@ -22,10 +26,11 @@ HireFlow AI is a local Streamlit application for recruiters. AI prepares structu
 
 ## 2. Windows setup
 
-Open PowerShell in the extracted project folder:
+Use Python 3.13 and PowerShell. If you already have the repository open, skip the first two commands.
 
 ```powershell
-cd D:\PythonProject1\hireflow-ai
+git clone https://github.com/PiYusH9805/hireflow-ai.git
+cd hireflow-ai
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --upgrade pip
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
