@@ -1,0 +1,286 @@
+{
+  "dataset_name": "HireFlow AI Matching Agent Evaluation",
+  "dataset_version": "1.0",
+  "generated_at_utc": "2026-11-25T17:04:12.890436+00:00",
+  "evaluation_scope": "Matching agent and evidence retrieval using pre-annotated candidate profiles. Resume parsing is excluded.",
+  "completed_cases": 4,
+  "total_cases": 4,
+  "failed_cases": 0,
+  "total_matcher_tokens": 7513,
+  "metrics": {
+    "count": 20,
+    "correct": 19,
+    "accuracy": 0.95,
+    "per_status": {
+      "supported": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 11
+      },
+      "partial": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 1
+      },
+      "unverified": {
+        "precision": 1.0,
+        "recall": 0.8571,
+        "f1": 0.9231,
+        "support": 7
+      },
+      "contradicted": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6667,
+        "support": 1
+      }
+    },
+    "macro_precision": 0.875,
+    "macro_recall": 0.9643,
+    "macro_f1": 0.8974,
+    "macro_average_note": "Macro averages use statuses present in reference labels."
+  },
+  "case_results": [
+    {
+      "case_id": "MATCH001",
+      "candidate_id": "CAND001",
+      "status": "PASS",
+      "comparisons": [
+        {
+          "criterion_id": "required-1",
+          "criterion": "Python",
+          "expected": "supported",
+          "predicted": "supported",
+          "correct": true
+        },
+        {
+          "criterion_id": "required-2",
+          "criterion": "SQL",
+          "expected": "supported",
+          "predicted": "supported",
+          "correct": true
+        },
+        {
+          "criterion_id": "required-3",
+          "criterion": "Django",
+          "expected": "supported",
+          "predicted": "supported",
+          "correct": true
+        },
+        {
+          "criterion_id": "preferred-1",
+          "criterion": "REST API",
+          "expected": "supported",
+          "predicted": "supported",
+          "correct": true
+        },
+        {
+          "criterion_id": "experience",
+          "criterion": "At least 2 years of relevant experience",
+          "expected": "supported",
+          "predicted": "supported",
+          "correct": true
+        }
+      ],
+      "limitations": [],
+      "retrieval": {
+        "method": "BM25 + cosine + RRF",
+        "embedding_deployment": "text-embedding-3-small",
+        "chunk_count": 1,
+        "chunk_characters": 1200,
+        "overlap_characters": 120,
+        "full_source_check": true
+      },
+      "matcher": {
+        "deployment": "gpt-4.1-mini",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "tokens": 1987,
+        "validation_attempts": 1
+      }
+    },
+    {
+      "case_id": "MATCH002",
+      "candidate_id": "CAND002",
+      "status": "PASS",
+      "comparisons": [
+        {
+          "criterion_id": "required-1",
+          "criterion": "Python",
+          "expected": "supported",
+          "predicted": "supported",
+          "correct": true
+        },
+        {
+          "criterion_id": "required-2",
+          "criterion": "SQL",
+          "expected": "supported",
+          "predicted": "supported",
+          "correct": true
+        },
+        {
+          "criterion_id": "required-3",
+          "criterion": "Django",
+          "expected": "unverified",
+          "predicted": "unverified",
+          "correct": true
+        },
+        {
+          "criterion_id": "preferred-1",
+          "criterion": "REST API",
+          "expected": "unverified",
+          "predicted": "unverified",
+          "correct": true
+        },
+        {
+          "criterion_id": "experience",
+          "criterion": "At least 2 years of relevant experience",
+          "expected": "contradicted",
+          "predicted": "contradicted",
+          "correct": true
+        }
+      ],
+      "limitations": [],
+      "retrieval": {
+        "method": "BM25 + cosine + RRF",
+        "embedding_deployment": "text-embedding-3-small",
+        "chunk_count": 1,
+        "chunk_characters": 1200,
+        "overlap_characters": 120,
+        "full_source_check": true
+      },
+      "matcher": {
+        "deployment": "gpt-4.1-mini",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "tokens": 1804,
+        "validation_attempts": 1
+      }
+    },
+    {
+      "case_id": "MATCH003",
+      "candidate_id": "CAND003",
+      "status": "PASS",
+      "comparisons": [
+        {
+          "criterion_id": "required-1",
+          "criterion": "Python",
+          "expected": "supported",
+          "predicted": "supported",
+          "correct": true
+        },
+        {
+          "criterion_id": "required-2",
+          "criterion": "SQL",
+          "expected": "unverified",
+          "predicted": "unverified",
+          "correct": true
+        },
+        {
+          "criterion_id": "required-3",
+          "criterion": "Django",
+          "expected": "supported",
+          "predicted": "supported",
+          "correct": true
+        },
+        {
+          "criterion_id": "preferred-1",
+          "criterion": "REST API",
+          "expected": "supported",
+          "predicted": "supported",
+          "correct": true
+        },
+        {
+          "criterion_id": "experience",
+          "criterion": "At least 2 years of relevant experience",
+          "expected": "supported",
+          "predicted": "supported",
+          "correct": true
+        }
+      ],
+      "limitations": [],
+      "retrieval": {
+        "method": "BM25 + cosine + RRF",
+        "embedding_deployment": "text-embedding-3-small",
+        "chunk_count": 1,
+        "chunk_characters": 1200,
+        "overlap_characters": 120,
+        "full_source_check": true
+      },
+      "matcher": {
+        "deployment": "gpt-4.1-mini",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "tokens": 1881,
+        "validation_attempts": 1
+      }
+    },
+    {
+      "case_id": "MATCH004",
+      "candidate_id": "CAND004",
+      "status": "MISMATCH",
+      "comparisons": [
+        {
+          "criterion_id": "required-1",
+          "criterion": "Python",
+          "expected": "unverified",
+          "predicted": "unverified",
+          "correct": true
+        },
+        {
+          "criterion_id": "required-2",
+          "criterion": "SQL",
+          "expected": "partial",
+          "predicted": "partial",
+          "correct": true
+        },
+        {
+          "criterion_id": "required-3",
+          "criterion": "Django",
+          "expected": "unverified",
+          "predicted": "unverified",
+          "correct": true
+        },
+        {
+          "criterion_id": "preferred-1",
+          "criterion": "REST API",
+          "expected": "unverified",
+          "predicted": "unverified",
+          "correct": true
+        },
+        {
+          "criterion_id": "experience",
+          "criterion": "At least 2 years of relevant experience",
+          "expected": "unverified",
+          "predicted": "contradicted",
+          "correct": false
+        }
+      ],
+      "limitations": [
+        "The resume does not explicitly mention Python or Django skills or relevant development experience, limiting verification of these criteria.",
+        "SQL knowledge is inferred only from MySQL database experience, which may not fully satisfy SQL criteria.",
+        "No mention of REST API development limits assessment of that preferred skill."
+      ],
+      "retrieval": {
+        "method": "BM25 + cosine + RRF",
+        "embedding_deployment": "text-embedding-3-small",
+        "chunk_count": 1,
+        "chunk_characters": 1200,
+        "overlap_characters": 120,
+        "full_source_check": true
+      },
+      "matcher": {
+        "deployment": "gpt-4.1-mini",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "tokens": 1841,
+        "validation_attempts": 1
+      }
+    }
+  ],
+  "limitations": [
+    "Small synthetic dataset.",
+    "Reference labels need independent human review.",
+    "Results do not establish real-world hiring validity.",
+    "Criterion classification is not a candidate ranking.",
+    "Resume parsing is not evaluated by this script."
+  ]
+}

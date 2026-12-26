@@ -1,0 +1,530 @@
+{
+  "dataset_name": "HireFlow AI Resume Parsing Evaluation",
+  "dataset_version": "1.0",
+  "generated_at_utc": "2026-11-25T17:14:39.318093+00:00",
+  "evaluation_scope": "Actual Resume Parsing Agent evaluated against synthetic, manually specified expected facts.",
+  "total_cases": 3,
+  "completed_cases": 3,
+  "failed_cases": 0,
+  "total_expected_facts": 19,
+  "matched_expected_facts": 17,
+  "missing_expected_facts": 2,
+  "unmatched_extractions": 1,
+  "metrics": {
+    "precision": 0.9444,
+    "recall": 0.8947,
+    "f1": 0.9189,
+    "categories": {
+      "certification": {
+        "expected_count": 2,
+        "matched": 2,
+        "missing": 0,
+        "unmatched_extractions": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "education": {
+        "expected_count": 2,
+        "matched": 2,
+        "missing": 0,
+        "unmatched_extractions": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "experience": {
+        "expected_count": 4,
+        "matched": 4,
+        "missing": 0,
+        "unmatched_extractions": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "project": {
+        "expected_count": 3,
+        "matched": 2,
+        "missing": 1,
+        "unmatched_extractions": 1,
+        "precision": 0.6667,
+        "recall": 0.6667,
+        "f1": 0.6667
+      },
+      "skill": {
+        "expected_count": 8,
+        "matched": 7,
+        "missing": 1,
+        "unmatched_extractions": 0,
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333
+      }
+    }
+  },
+  "total_parser_tokens": 2715,
+  "case_results": [
+    {
+      "case_id": "RESUME001",
+      "status": "PASS",
+      "metrics": {
+        "expected_facts": 9,
+        "matched_facts": 9,
+        "missing_facts": 0,
+        "unmatched_or_duplicate_extractions": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "macro_f1": 1.0,
+        "categories": {
+          "certification": {
+            "expected_count": 1,
+            "extracted_count": 1,
+            "matched_expected": 1,
+            "missing_expected": 0,
+            "unmatched_or_duplicate_extractions": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "education": {
+            "expected_count": 1,
+            "extracted_count": 1,
+            "matched_expected": 1,
+            "missing_expected": 0,
+            "unmatched_or_duplicate_extractions": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "experience": {
+            "expected_count": 2,
+            "extracted_count": 2,
+            "matched_expected": 2,
+            "missing_expected": 0,
+            "unmatched_or_duplicate_extractions": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "project": {
+            "expected_count": 1,
+            "extracted_count": 1,
+            "matched_expected": 1,
+            "missing_expected": 0,
+            "unmatched_or_duplicate_extractions": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "skill": {
+            "expected_count": 4,
+            "extracted_count": 4,
+            "matched_expected": 4,
+            "missing_expected": 0,
+            "unmatched_or_duplicate_extractions": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "model": {
+        "deployment": "gpt-4.1-mini",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "tokens": 1094
+      },
+      "evidence_validation": {
+        "passed": true,
+        "explanation": "The existing ResumeProfile validator accepted all returned evidence references and quotes."
+      },
+      "parser_uncertainties": [],
+      "missing_expected_facts": [],
+      "unmatched_extractions_for_manual_review": [],
+      "forbidden_category_findings": [],
+      "extracted_facts": [
+        {
+          "category": "skill",
+          "statement": "Python",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "SKILLS: Python, SQL, FastAPI, Docker"
+            }
+          ]
+        },
+        {
+          "category": "skill",
+          "statement": "SQL",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "SKILLS: Python, SQL, FastAPI, Docker"
+            }
+          ]
+        },
+        {
+          "category": "skill",
+          "statement": "FastAPI",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "SKILLS: Python, SQL, FastAPI, Docker"
+            }
+          ]
+        },
+        {
+          "category": "skill",
+          "statement": "Docker",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "SKILLS: Python, SQL, FastAPI, Docker"
+            }
+          ]
+        },
+        {
+          "category": "experience",
+          "statement": "Python Developer at Acme Technologies (January 2022 - December 2024)",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "Python Developer at Acme Technologies (January 2022 - December 2024)."
+            }
+          ]
+        },
+        {
+          "category": "experience",
+          "statement": "Built REST APIs using Python and FastAPI; maintained PostgreSQL databases.",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "Built REST APIs using Python and FastAPI; maintained PostgreSQL databases."
+            }
+          ]
+        },
+        {
+          "category": "education",
+          "statement": "B.Tech in Computer Science, Central State University (2018 - 2022)",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "B.Tech in Computer Science, Central State University (2018 - 2022)."
+            }
+          ]
+        },
+        {
+          "category": "project",
+          "statement": "Inventory Management API: Developed a FastAPI service with PostgreSQL and Docker.",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "Inventory Management API: Developed a FastAPI service with PostgreSQL and Docker."
+            }
+          ]
+        },
+        {
+          "category": "certification",
+          "statement": "AWS Certified Cloud Practitioner (2023)",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "AWS Certified Cloud Practitioner (2023)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "RESUME002",
+      "status": "PASS",
+      "metrics": {
+        "expected_facts": 5,
+        "matched_facts": 5,
+        "missing_facts": 0,
+        "unmatched_or_duplicate_extractions": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "macro_f1": 1.0,
+        "categories": {
+          "certification": {
+            "expected_count": 0,
+            "extracted_count": 0,
+            "matched_expected": 0,
+            "missing_expected": 0,
+            "unmatched_or_duplicate_extractions": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "education": {
+            "expected_count": 1,
+            "extracted_count": 1,
+            "matched_expected": 1,
+            "missing_expected": 0,
+            "unmatched_or_duplicate_extractions": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "experience": {
+            "expected_count": 0,
+            "extracted_count": 0,
+            "matched_expected": 0,
+            "missing_expected": 0,
+            "unmatched_or_duplicate_extractions": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "project": {
+            "expected_count": 1,
+            "extracted_count": 1,
+            "matched_expected": 1,
+            "missing_expected": 0,
+            "unmatched_or_duplicate_extractions": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "skill": {
+            "expected_count": 3,
+            "extracted_count": 3,
+            "matched_expected": 3,
+            "missing_expected": 0,
+            "unmatched_or_duplicate_extractions": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "model": {
+        "deployment": "gpt-4.1-mini",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "tokens": 793
+      },
+      "evidence_validation": {
+        "passed": true,
+        "explanation": "The existing ResumeProfile validator accepted all returned evidence references and quotes."
+      },
+      "parser_uncertainties": [],
+      "missing_expected_facts": [],
+      "unmatched_extractions_for_manual_review": [],
+      "forbidden_category_findings": [],
+      "extracted_facts": [
+        {
+          "category": "skill",
+          "statement": "Java",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "Java, Spring Boot, MySQL"
+            }
+          ]
+        },
+        {
+          "category": "skill",
+          "statement": "Spring Boot",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "Java, Spring Boot, MySQL"
+            }
+          ]
+        },
+        {
+          "category": "skill",
+          "statement": "MySQL",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "Java, Spring Boot, MySQL"
+            }
+          ]
+        },
+        {
+          "category": "education",
+          "statement": "Diploma in Software Engineering, Metro Polytechnic (2021 - 2024)",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "Diploma in Software Engineering, Metro Polytechnic (2021 - 2024)."
+            }
+          ]
+        },
+        {
+          "category": "project",
+          "statement": "Library Management Application: Created a Java and MySQL desktop application",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "Library Management Application: Created a Java and MySQL desktop application."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "RESUME003",
+      "status": "REVIEW_REQUIRED",
+      "metrics": {
+        "expected_facts": 5,
+        "matched_facts": 3,
+        "missing_facts": 2,
+        "unmatched_or_duplicate_extractions": 1,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6667,
+        "macro_f1": 0.5,
+        "categories": {
+          "certification": {
+            "expected_count": 1,
+            "extracted_count": 1,
+            "matched_expected": 1,
+            "missing_expected": 0,
+            "unmatched_or_duplicate_extractions": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "education": {
+            "expected_count": 0,
+            "extracted_count": 0,
+            "matched_expected": 0,
+            "missing_expected": 0,
+            "unmatched_or_duplicate_extractions": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "experience": {
+            "expected_count": 2,
+            "extracted_count": 2,
+            "matched_expected": 2,
+            "missing_expected": 0,
+            "unmatched_or_duplicate_extractions": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "project": {
+            "expected_count": 1,
+            "extracted_count": 1,
+            "matched_expected": 0,
+            "missing_expected": 1,
+            "unmatched_or_duplicate_extractions": 1,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "skill": {
+            "expected_count": 1,
+            "extracted_count": 0,
+            "matched_expected": 0,
+            "missing_expected": 1,
+            "unmatched_or_duplicate_extractions": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "model": {
+        "deployment": "gpt-4.1-mini",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "tokens": 828
+      },
+      "evidence_validation": {
+        "passed": true,
+        "explanation": "The existing ResumeProfile validator accepted all returned evidence references and quotes."
+      },
+      "parser_uncertainties": [],
+      "missing_expected_facts": [
+        {
+          "category": "project",
+          "canonical": "Test Case Organizer",
+          "aliases": [
+            "Test Case Organizer"
+          ],
+          "source_id": "p1",
+          "source_quote": "Test Case Organizer: Built a small Python script to organize CSV test cases."
+        },
+        {
+          "category": "skill",
+          "canonical": "Python",
+          "aliases": [
+            "Python"
+          ],
+          "source_id": "p1",
+          "source_quote": "Test Case Organizer: Built a small Python script to organize CSV test cases."
+        }
+      ],
+      "unmatched_extractions_for_manual_review": [
+        {
+          "category": "project",
+          "statement": "Built a small Python script to organize CSV test cases.",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "Test Case Organizer: Built a small Python script to organize CSV test cases."
+            }
+          ],
+          "review_note": "This extraction did not match the current reference aliases. Manual review is required; it is not automatically a hallucination."
+        }
+      ],
+      "forbidden_category_findings": [],
+      "extracted_facts": [
+        {
+          "category": "experience",
+          "statement": "QA Analyst at Northwind Labs (March 2023 - February 2024).",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "QA Analyst at Northwind Labs (March 2023 - February 2024)."
+            }
+          ]
+        },
+        {
+          "category": "experience",
+          "statement": "Wrote manual test cases and documented defects for a web application.",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "Wrote manual test cases and documented defects for a web application."
+            }
+          ]
+        },
+        {
+          "category": "project",
+          "statement": "Built a small Python script to organize CSV test cases.",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "Test Case Organizer: Built a small Python script to organize CSV test cases."
+            }
+          ]
+        },
+        {
+          "category": "certification",
+          "statement": "ISTQB Foundation Level (2024).",
+          "evidence": [
+            {
+              "source_id": "p1",
+              "quote": "ISTQB Foundation Level (2024)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Small synthetic dataset.",
+    "Reference facts and aliases require independent human review.",
+    "Alias-based matching may miss valid paraphrases.",
+    "Unmatched extractions require manual review and are not automatically hallucinations.",
+    "Evidence citation validation does not prove semantic correctness.",
+    "Results do not establish real-world resume parsing accuracy."
+  ]
+}

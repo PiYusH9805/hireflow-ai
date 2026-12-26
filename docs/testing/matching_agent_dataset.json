@@ -1,0 +1,266 @@
+
+{
+  "dataset_name": "HireFlow AI Matching Agent Evaluation",
+  "version": "1.0",
+  "description": "Synthetic criterion-level evaluation cases",
+  "notes": "Reference labels are proposed synthetic labels and must be manually reviewed before benchmarking.",
+  "cases": [
+    {
+      "case_id": "MATCH001",
+      "candidate_id": "CAND001",
+      "job": {
+        "title": "Python Developer",
+        "required_skills": ["Python", "SQL", "Django"],
+        "preferred_skills": ["REST API"],
+        "experience": 2
+      },
+      "blocks": [
+        {
+          "id": "p1",
+          "label": "Synthetic Resume",
+          "text": "Skills: Python, SQL, Django, REST API\nRelevant experience: 3 years building Python/Django web applications and REST APIs."
+        }
+      ],
+      "profile": {
+        "facts": [
+          {
+            "category": "skill",
+            "statement": "Candidate lists Python.",
+            "evidence": [
+              {
+                "source_id": "p1",
+                "quote": "Skills: Python, SQL, Django, REST API"
+              }
+            ]
+          },
+          {
+            "category": "skill",
+            "statement": "Candidate lists SQL.",
+            "evidence": [
+              {
+                "source_id": "p1",
+                "quote": "Skills: Python, SQL, Django, REST API"
+              }
+            ]
+          },
+          {
+            "category": "skill",
+            "statement": "Candidate lists Django.",
+            "evidence": [
+              {
+                "source_id": "p1",
+                "quote": "Skills: Python, SQL, Django, REST API"
+              }
+            ]
+          },
+          {
+            "category": "skill",
+            "statement": "Candidate lists REST API.",
+            "evidence": [
+              {
+                "source_id": "p1",
+                "quote": "Skills: Python, SQL, Django, REST API"
+              }
+            ]
+          },
+          {
+            "category": "experience",
+            "statement": "Candidate reports three years of relevant experience.",
+            "evidence": [
+              {
+                "source_id": "p1",
+                "quote": "Relevant experience: 3 years building Python/Django web applications and REST APIs."
+              }
+            ]
+          }
+        ],
+        "uncertainties": []
+      },
+      "expected_assessments": {
+        "required-1": "supported",
+        "required-2": "supported",
+        "required-3": "supported",
+        "preferred-1": "supported",
+        "experience": "supported"
+      }
+    },
+    {
+      "case_id": "MATCH002",
+      "candidate_id": "CAND002",
+      "job": {
+        "title": "Python Developer",
+        "required_skills": ["Python", "SQL", "Django"],
+        "preferred_skills": ["REST API"],
+        "experience": 2
+      },
+      "blocks": [
+        {
+          "id": "p1",
+          "label": "Synthetic Resume",
+          "text": "Skills: Python, SQL\nRelevant experience: 1 year building Python scripts and SQL reports."
+        }
+      ],
+      "profile": {
+        "facts": [
+          {
+            "category": "skill",
+            "statement": "Candidate lists Python.",
+            "evidence": [
+              {
+                "source_id": "p1",
+                "quote": "Skills: Python, SQL"
+              }
+            ]
+          },
+          {
+            "category": "skill",
+            "statement": "Candidate lists SQL.",
+            "evidence": [
+              {
+                "source_id": "p1",
+                "quote": "Skills: Python, SQL"
+              }
+            ]
+          },
+          {
+            "category": "experience",
+            "statement": "Candidate reports one year of relevant experience.",
+            "evidence": [
+              {
+                "source_id": "p1",
+                "quote": "Relevant experience: 1 year building Python scripts and SQL reports."
+              }
+            ]
+          }
+        ],
+        "uncertainties": []
+      },
+      "expected_assessments": {
+        "required-1": "supported",
+        "required-2": "supported",
+        "required-3": "unverified",
+        "preferred-1": "unverified",
+        "experience": "contradicted"
+      }
+    },
+    {
+      "case_id": "MATCH003",
+      "candidate_id": "CAND003",
+      "job": {
+        "title": "Python Developer",
+        "required_skills": ["Python", "SQL", "Django"],
+        "preferred_skills": ["REST API"],
+        "experience": 2
+      },
+      "blocks": [
+        {
+          "id": "p1",
+          "label": "Synthetic Resume",
+          "text": "Skills: Python, Django, REST API\nRelevant experience: 2 years developing Python/Django web applications."
+        }
+      ],
+      "profile": {
+        "facts": [
+          {
+            "category": "skill",
+            "statement": "Candidate lists Python.",
+            "evidence": [
+              {
+                "source_id": "p1",
+                "quote": "Skills: Python, Django, REST API"
+              }
+            ]
+          },
+          {
+            "category": "skill",
+            "statement": "Candidate lists Django.",
+            "evidence": [
+              {
+                "source_id": "p1",
+                "quote": "Skills: Python, Django, REST API"
+              }
+            ]
+          },
+          {
+            "category": "skill",
+            "statement": "Candidate lists REST API.",
+            "evidence": [
+              {
+                "source_id": "p1",
+                "quote": "Skills: Python, Django, REST API"
+              }
+            ]
+          },
+          {
+            "category": "experience",
+            "statement": "Candidate reports two years of relevant experience.",
+            "evidence": [
+              {
+                "source_id": "p1",
+                "quote": "Relevant experience: 2 years developing Python/Django web applications."
+              }
+            ]
+          }
+        ],
+        "uncertainties": []
+      },
+      "expected_assessments": {
+        "required-1": "supported",
+        "required-2": "unverified",
+        "required-3": "supported",
+        "preferred-1": "supported",
+        "experience": "supported"
+      }
+    },
+    {
+      "case_id": "MATCH004",
+      "candidate_id": "CAND004",
+      "job": {
+        "title": "Python Developer",
+        "required_skills": ["Python", "SQL", "Django"],
+        "preferred_skills": ["REST API"],
+        "experience": 2
+      },
+      "blocks": [
+        {
+          "id": "p1",
+          "label": "Synthetic Resume",
+          "text": "Skills: Java, Spring Boot, MySQL\nExperience: 4 years working in IT operations support."
+        }
+      ],
+      "profile": {
+        "facts": [
+          {
+            "category": "skill",
+            "statement": "Candidate lists Java.",
+            "evidence": [
+              {
+                "source_id": "p1",
+                "quote": "Skills: Java, Spring Boot, MySQL"
+              }
+            ]
+          },
+          {
+            "category": "experience",
+            "statement": "Candidate reports four years in IT operations support.",
+            "evidence": [
+              {
+                "source_id": "p1",
+                "quote": "Experience: 4 years working in IT operations support."
+              }
+            ]
+          }
+        ],
+        "uncertainties": []
+      },
+      "expected_assessments": {
+        "required-1": "unverified",
+        "required-2": "partial",
+        "required-3": "unverified",
+        "preferred-1": "unverified",
+        "experience": "unverified"
+        }
+    }
+  ]
+}
+

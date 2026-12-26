@@ -1,0 +1,186 @@
+
+{
+  "dataset_name": "HireFlow AI Resume Parsing Evaluation",
+  "version": "1.0",
+  "description": "Synthetic resumes with manually specified expected facts.",
+  "notes": "Expected facts and source quotes must be independently reviewed before benchmarking.",
+  "cases": [
+    {
+      "case_id": "RESUME001",
+      "blocks": [
+        {
+          "id": "p1",
+          "label": "Synthetic Resume Page 1",
+          "text": "PROFILE\nSKILLS: Python, SQL, FastAPI, Docker\n\nEXPERIENCE\nPython Developer at Acme Technologies (January 2022 - December 2024).\nBuilt REST APIs using Python and FastAPI; maintained PostgreSQL databases.\n\nEDUCATION\nB.Tech in Computer Science, Central State University (2018 - 2022).\n\nPROJECTS\nInventory Management API: Developed a FastAPI service with PostgreSQL and Docker.\n\nCERTIFICATION\nAWS Certified Cloud Practitioner (2023)."
+        }
+      ],
+      "expected_facts": [
+        {
+          "category": "skill",
+          "canonical": "Python",
+          "aliases": ["Python"],
+          "source_id": "p1",
+          "source_quote": "SKILLS: Python, SQL, FastAPI, Docker"
+        },
+        {
+          "category": "skill",
+          "canonical": "SQL",
+          "aliases": ["SQL"],
+          "source_id": "p1",
+          "source_quote": "SKILLS: Python, SQL, FastAPI, Docker"
+        },
+        {
+          "category": "skill",
+          "canonical": "FastAPI",
+          "aliases": ["FastAPI"],
+          "source_id": "p1",
+          "source_quote": "SKILLS: Python, SQL, FastAPI, Docker"
+        },
+        {
+          "category": "skill",
+          "canonical": "Docker",
+          "aliases": ["Docker"],
+          "source_id": "p1",
+          "source_quote": "SKILLS: Python, SQL, FastAPI, Docker"
+        },
+        {
+          "category": "experience",
+          "canonical": "Python Developer",
+          "aliases": ["Python Developer", "Acme Technologies"],
+          "source_id": "p1",
+          "source_quote": "Python Developer at Acme Technologies (January 2022 - December 2024)."
+        },
+        {
+          "category": "experience",
+          "canonical": "API development",
+          "aliases": ["Built REST APIs"],
+          "source_id": "p1",
+          "source_quote": "Built REST APIs using Python and FastAPI; maintained PostgreSQL databases."
+        },
+        {
+          "category": "education",
+          "canonical": "B.Tech in Computer Science",
+          "aliases": ["B.Tech", "Computer Science"],
+          "source_id": "p1",
+          "source_quote": "B.Tech in Computer Science, Central State University (2018 - 2022)."
+        },
+        {
+          "category": "project",
+          "canonical": "Inventory Management API",
+          "aliases": ["Inventory Management API"],
+          "source_id": "p1",
+          "source_quote": "Inventory Management API: Developed a FastAPI service with PostgreSQL and Docker."
+        },
+        {
+          "category": "certification",
+          "canonical": "AWS Certified Cloud Practitioner",
+          "aliases": ["AWS Certified Cloud Practitioner"],
+          "source_id": "p1",
+          "source_quote": "AWS Certified Cloud Practitioner (2023)."
+        }
+      ],
+      "must_not_infer_categories": []
+    },
+    {
+      "case_id": "RESUME002",
+      "blocks": [
+        {
+          "id": "p1",
+          "label": "Synthetic Resume Page 1",
+          "text": "SKILLS\nJava, Spring Boot, MySQL\n\nEDUCATION\nDiploma in Software Engineering, Metro Polytechnic (2021 - 2024).\n\nPROJECTS\nLibrary Management Application: Created a Java and MySQL desktop application."
+        }
+      ],
+      "expected_facts": [
+        {
+          "category": "skill",
+          "canonical": "Java",
+          "aliases": ["Java"],
+          "source_id": "p1",
+          "source_quote": "Java, Spring Boot, MySQL"
+        },
+        {
+          "category": "skill",
+          "canonical": "Spring Boot",
+          "aliases": ["Spring Boot"],
+          "source_id": "p1",
+          "source_quote": "Java, Spring Boot, MySQL"
+        },
+        {
+          "category": "skill",
+          "canonical": "MySQL",
+          "aliases": ["MySQL"],
+          "source_id": "p1",
+          "source_quote": "Java, Spring Boot, MySQL"
+        },
+        {
+          "category": "education",
+          "canonical": "Diploma in Software Engineering",
+          "aliases": ["Diploma in Software Engineering"],
+          "source_id": "p1",
+          "source_quote": "Diploma in Software Engineering, Metro Polytechnic (2021 - 2024)."
+        },
+        {
+          "category": "project",
+          "canonical": "Library Management Application",
+          "aliases": ["Library Management Application"],
+          "source_id": "p1",
+          "source_quote": "Library Management Application: Created a Java and MySQL desktop application."
+        }
+      ],
+      "must_not_infer_categories": [
+        "experience",
+        "certification"
+      ]
+    },
+    {
+      "case_id": "RESUME003",
+      "blocks": [
+        {
+          "id": "p1",
+          "label": "Synthetic Resume Page 1",
+          "text": "PROFESSIONAL EXPERIENCE\nQA Analyst at Northwind Labs (March 2023 - February 2024).\nWrote manual test cases and documented defects for a web application.\n\nPROJECT\nTest Case Organizer: Built a small Python script to organize CSV test cases.\n\nCERTIFICATION\nISTQB Foundation Level (2024)."
+        }
+      ],
+      "expected_facts": [
+        {
+          "category": "experience",
+          "canonical": "QA Analyst",
+          "aliases": ["QA Analyst", "Northwind Labs"],
+          "source_id": "p1",
+          "source_quote": "QA Analyst at Northwind Labs (March 2023 - February 2024)."
+        },
+        {
+          "category": "experience",
+          "canonical": "Manual testing",
+          "aliases": ["Wrote manual test cases"],
+          "source_id": "p1",
+          "source_quote": "Wrote manual test cases and documented defects for a web application."
+        },
+        {
+          "category": "project",
+          "canonical": "Test Case Organizer",
+          "aliases": ["Test Case Organizer"],
+          "source_id": "p1",
+          "source_quote": "Test Case Organizer: Built a small Python script to organize CSV test cases."
+        },
+        {
+          "category": "skill",
+          "canonical": "Python",
+          "aliases": ["Python"],
+          "source_id": "p1",
+          "source_quote": "Test Case Organizer: Built a small Python script to organize CSV test cases."
+        },
+        {
+          "category": "certification",
+          "canonical": "ISTQB Foundation Level",
+          "aliases": ["ISTQB Foundation Level"],
+          "source_id": "p1",
+          "source_quote": "ISTQB Foundation Level (2024)."
+        }
+      ],
+      "must_not_infer_categories": [
+        "education"
+      ]
+    }
+  ]
+}
